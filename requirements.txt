@@ -1,0 +1,8 @@
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scipy>=1.14.0
+tabulate
+pyarrow
